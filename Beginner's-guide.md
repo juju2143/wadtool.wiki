@@ -1,4 +1,3 @@
-# Beginner's guide
 ### (aka "Non-nerd Starter Pack)
 
 Currently `wadtool` is command line only -
