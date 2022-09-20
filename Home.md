@@ -8,7 +8,7 @@ This wiki should be a one-stop shop of information about wadtool and the files c
 
 Manual pages and tutorials.
 
-- [[Getting started]]
+- [[Beginner's guide]]
 
 ## About MTVMG/M2K
 
